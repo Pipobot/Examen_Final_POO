@@ -1,0 +1,119 @@
+/* LuzEscena - hoja de estilos propia (RF7). Se aplica a todas las vistas y diálogos. */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.raiz, .formulario {
+    -fx-background-color: #f4f1ea;
+}
+
+.encabezado {
+    -fx-background-color: #1f2233;
+}
+
+.titulo {
+    -fx-text-fill: #f5b800;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: #d8d8e4;
+    -fx-font-size: 13px;
+}
+
+.titulo-formulario {
+    -fx-text-fill: #1f2233;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo-formulario {
+    -fx-text-fill: #1f2233;
+    -fx-font-weight: bold;
+}
+
+.panel-tipo {
+    -fx-background-color: #ffffff;
+    -fx-padding: 10;
+    -fx-background-radius: 6;
+    -fx-border-color: #ddd6c8;
+    -fx-border-radius: 6;
+}
+
+.resumen {
+    -fx-text-fill: #1f2233;
+    -fx-font-style: italic;
+}
+
+.button {
+    -fx-background-color: #e4dfd2;
+    -fx-text-fill: #1f2233;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #d6cfbd;
+}
+
+.boton-principal {
+    -fx-background-color: #f5b800;
+    -fx-font-weight: bold;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #e0a800;
+}
+
+.boton-peligro {
+    -fx-background-color: #c0392b;
+    -fx-text-fill: white;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #a93226;
+}
+
+.text-field:focused, .combo-box-base:focused {
+    -fx-border-color: #f5b800;
+}
+
+/* I2: estilo distinto para cada estado en las filas de la tabla */
+.table-row-cell.fila-pendiente {
+    -fx-background-color: #fff3c4;
+}
+.table-row-cell.fila-pendiente .table-cell {
+    -fx-text-fill: #5c4500;
+}
+
+.table-row-cell.fila-proceso {
+    -fx-background-color: #cfe5ff;
+}
+.table-row-cell.fila-proceso .table-cell {
+    -fx-text-fill: #0b3a6b;
+}
+
+.table-row-cell.fila-finalizada {
+    -fx-background-color: #d8d8d8;
+}
+.table-row-cell.fila-finalizada .table-cell {
+    -fx-text-fill: #555555;
+    -fx-font-style: italic;
+}
+
+.table-row-cell:selected,
+.table-row-cell.fila-pendiente:selected,
+.table-row-cell.fila-proceso:selected,
+.table-row-cell.fila-finalizada:selected {
+    -fx-background-color: #1f2233;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #ffffff;
+}
+
+.dialog-pane {
+    -fx-background-color: #f4f1ea;
+}

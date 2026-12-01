@@ -1,0 +1,16 @@
+# Compilados y dependencias descargadas
+target/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Credenciales reales (usar db.properties.example como plantilla)
+src/main/resources/db.properties
+
+# Sistema
+.DS_Store
+Thumbs.db

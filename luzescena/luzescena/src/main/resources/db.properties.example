@@ -1,0 +1,5 @@
+# Copiar como db.properties y ajustar con las credenciales locales.
+# db.properties NO se sube al repositorio (esta en .gitignore).
+db.url=jdbc:mysql://localhost:3306/luzescena?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+db.usuario=root
+db.clave=
